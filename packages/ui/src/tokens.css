@@ -1,0 +1,33 @@
+:root {
+  --yu-ink: #18334f;
+  --yu-muted: #8295a9;
+  --yu-blue-700: #1d5d8c;
+  --yu-blue-500: #4ca9d4;
+  --yu-surface: rgba(255, 255, 255, 0.76);
+  --yu-border: rgba(255, 255, 255, 0.92);
+  --yu-radius-card: 16px;
+  --yu-shadow-soft: 0 12px 40px rgba(43, 76, 112, 0.06);
+}
+
+.yu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.7rem 0.95rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+.yu-button:focus-visible { outline: 3px solid #79bfe4; outline-offset: 2px; }
+.yu-button:active { transform: translateY(1px); }
+.yu-button--primary { background: var(--yu-blue-700); color: white; }
+.yu-button--secondary { background: #e7f1fb; color: var(--yu-blue-700); }
+.yu-button--ghost { background: transparent; color: var(--yu-blue-700); }
+@media (prefers-reduced-motion: reduce) {
+  .yu-button { transition: none; }
+}
