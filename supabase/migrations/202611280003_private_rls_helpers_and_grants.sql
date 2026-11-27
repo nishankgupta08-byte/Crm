@@ -57,6 +57,7 @@ for all to authenticated
 using ((select private.has_org_role(organization_id, array['owner','admin'])))
 with check ((select private.has_org_role(organization_id, array['owner','admin'])));
 
+drop policy if exists "members can view memberships in their organizations" on public.organization_memberships;
 drop policy if exists "staff can view memberships in their organizations" on public.organization_memberships;
 drop policy if exists "staff can view organisation memberships" on public.organization_memberships;
 create policy "staff can view organisation memberships" on public.organization_memberships
